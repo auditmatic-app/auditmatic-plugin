@@ -18,7 +18,7 @@
     "rank-tracking",
     "local-seo"
   ],
-  "logo": "https://auditmatic.app/android-chrome-512x512.png",
+  "logo": "assets/icon.png",
   "skills": "skills",
   "mcpServers": ".mcp.json"
 }
