@@ -58,7 +58,7 @@ Server URL: `https://auditmatic.app/mcp` (Streamable HTTP, sign in with OAuth).
 With the skills:
 
 ```
-claude plugin marketplace add rameshmkumar/auditmatic-plugin
+claude plugin marketplace add auditmatic-app/auditmatic-plugin
 claude plugin install auditmatic@auditmatic
 ```
 
