@@ -48,6 +48,20 @@
 | 📊 **Search Console** | Read your real clicks, impressions and indexing status |
 | 📝 **Reports** | Write a shareable report from the findings |
 
+## Other AI models write some answers
+
+Website research, prompt suggestions and prompt research are written by an OpenAI model (GPT-5.6 Luna), run through OpenRouter. AI visibility checks send your questions to ChatGPT (OpenAI), Gemini and Google AI Overviews (Google), Claude (Anthropic) and Perplexity, through DataForSEO, and those services write the answers.
+
+## What the tools can change
+
+- **Delete:** saved reports, report templates, site audits, saved keywords and tracked keywords.
+- **Replace:** saved project notes, reports and tracking settings.
+- **Publish:** create a public link to a report, which anyone with the link can open.
+- **Send:** submit your page addresses to search engines with IndexNow.
+- **Spend:** paid lookups and scheduled checks use your Auditmatic credits.
+
+No tool can charge your card or buy credits.
+
 ## Install
 
 Server URL: `https://auditmatic.app/mcp` (Streamable HTTP, sign in with OAuth).
