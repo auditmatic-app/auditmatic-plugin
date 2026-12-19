@@ -1,8 +1,8 @@
 {
   "name": "auditmatic",
   "displayName": "Auditmatic",
-  "version": "1.0.1",
-  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant.",
+  "version": "1.0.2",
+  "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from your AI assistant. Its tools can also delete and replace saved work, publish report links, send page addresses to search engines and spend Auditmatic credits.",
   "author": {
     "name": "Auditmatic",
     "url": "https://auditmatic.app"
