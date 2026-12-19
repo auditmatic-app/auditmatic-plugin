@@ -43,8 +43,6 @@
       "Suggest prompts to track in AI answers for my business and show me the cost.",
       "Which sources and competitors appear in my saved AI answers?"
     ],
-    "supportURL": "https://auditmatic.app/support",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "supportURL": "https://auditmatic.app/support"
   }
 }
